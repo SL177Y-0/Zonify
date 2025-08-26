@@ -6,7 +6,7 @@ Zonify is a modern web application that revolutionizes zoning management through
 
 ![Zonify Interface](frontend/public/cluster-view.png)
 
-![Zonify Interface](frontend/public/parcel-view.png)
+![Zonify Interface](frontend/public/parcle-view.png)
 
 ## ✨ Core Features
 
